@@ -2,7 +2,7 @@
     "name": "rstest-empty-coverage-error",
     "version": "1.0.0",
     "scripts": {
-        "test": "",
+        "test:coverage:without-spy": "pnpm rstest --passWithNoTests --coverage",
         "test:coverage": "NODE_OPTIONS=\"--require ./spy.js\" pnpm rstest --passWithNoTests --coverage"
     },
     "devDependencies": {
